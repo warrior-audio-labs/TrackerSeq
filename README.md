@@ -1,10 +1,6 @@
 # Tracker Seq
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is tracker seq A plug-in module for VCV rack. Even though I'm totally blind, for a long time I particularly wanted to use old school trackers, particularly as I am a fan of jungle. With the release of Rack Access and the recent accessibility of VCV Rack, I thought I would try to make a module that was based on the workflow of a tracker style sequencer. This is my attempt. It is completely compatible with rack access and should be completely accessible to those blind users using screen readers. It is vibe-coded with AI, open code specifically. I am not a software developer and do not claim to be. If you are a user, then feel free to enjoy this plugin and submit any bug reports or errors that you find. And if you are a developer and feel that you can meaningfully improve this plugin or any of the project, then feel free to submit your contributions for review.
 
 A RackAccess-friendly tracker sequencer for VCV Rack 2 (Tracker Lite v1),
 designed for keyboard and VoiceOver operation with standard Rack controls
