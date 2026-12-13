@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142.24mm" height="128.5mm" viewBox="0 0 142.24 128.5">
+  <rect width="142.24" height="128.5" fill="#1f1f1f"/>
+  <rect x="0.5" y="0.5" width="141.24" height="127.5" fill="none" stroke="#666" stroke-width="0.5"/>
+  <text x="71.12" y="8" font-family="Arial, sans-serif" font-size="5" fill="#f0f0f0" text-anchor="middle">TRACKER SEQ</text>
+
+  <text x="10.16" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">CLK IN</text>
+  <text x="20.32" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RESET</text>
+  <text x="30.48" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RUN</text>
+  <text x="51.12" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RND CV</text>
+  <text x="61.28" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">MUTATE</text>
+  <text x="71.44" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">VEL CV</text>
+  <text x="81.6" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">PAT ADV</text>
+  <text x="91.76" y="16" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">LEN CV</text>
+
+  <text x="10.16" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">BPM</text>
+  <text x="20.32" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RUN</text>
+  <text x="30.48" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RESET</text>
+  <text x="43.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">M1</text>
+  <text x="51.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">S1</text>
+  <text x="59.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">M2</text>
+  <text x="67.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">S2</text>
+  <text x="75.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">M3</text>
+  <text x="83.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">S3</text>
+  <text x="91.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">M4</text>
+  <text x="99.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">S4</text>
+  <text x="107.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">CLK SRC</text>
+  <text x="117.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">DIV</text>
+  <text x="127.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">EXT RES</text>
+  <text x="137.0" y="30" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">SWING</text>
+
+  <text x="10.16" y="50" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">PATTRN</text>
+  <text x="20.32" y="50" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">LENGTH</text>
+  <text x="30.48" y="50" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">TRACK</text>
+  <text x="43.0" y="50" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">STEP</text>
+  <text x="55.0" y="50" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">BAR</text>
+
+  <text x="10.16" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">NOTE</text>
+  <text x="20.32" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">GATE</text>
+  <text x="30.48" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">GATE %</text>
+  <text x="43.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">STEP LEN</text>
+  <text x="55.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">VEL</text>
+  <text x="67.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">PROB</text>
+  <text x="79.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RND</text>
+  <text x="91.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RATCH</text>
+  <text x="103.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">NUDGE</text>
+  <text x="115.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">ACCENT</text>
+  <text x="127.0" y="70" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">CONDITION</text>
+  <text x="10.16" y="60" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc">Bar steps 1-16:</text>
+
+  <text x="10.16" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">QUANT</text>
+  <text x="20.32" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">SCALE</text>
+  <text x="30.48" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">ROOT</text>
+  <text x="43.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">POST SCL</text>
+  <text x="55.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">FIX VEL</text>
+  <text x="67.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">VEL MODE</text>
+  <text x="79.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">TRNSP</text>
+  <text x="91.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">UNIT</text>
+  <text x="103.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">TARGET</text>
+  <text x="115.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">APPLY</text>
+  <text x="127.0" y="87" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">APPLY P</text>
+
+  <text x="10.16" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">NOTE CV</text>
+  <text x="20.32" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">GATE CV</text>
+  <text x="30.48" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">PROB CV</text>
+  <text x="43.0" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RATCH CV</text>
+  <text x="55.0" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">NUDGE CV</text>
+  <text x="67.0" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">GATE LEN CV</text>
+  <text x="79.0" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">FILL CV</text>
+  <text x="91.0" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">COND CV</text>
+  <text x="103.16" y="98" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">SWING CV</text>
+
+  <text x="118.0" y="16" font-family="Arial, sans-serif" font-size="2.2" fill="#ccc" text-anchor="middle">TRACK VIEW</text>
+
+  <text x="50.0" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">T1</text>
+  <text x="60.16" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">T2</text>
+  <text x="70.32" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">T3</text>
+  <text x="80.48" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">T4</text>
+  <text x="91.44" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">RUN</text>
+  <text x="101.6" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">STEP</text>
+  <text x="111.76" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">CLOCK</text>
+  <text x="121.92" y="104" font-family="Arial, sans-serif" font-size="2.0" fill="#ccc" text-anchor="middle">EOP</text>
+  <text x="45.0" y="108.5" font-family="Arial, sans-serif" font-size="1.8" fill="#aaa">P</text>
+  <text x="45.0" y="116.5" font-family="Arial, sans-serif" font-size="1.8" fill="#aaa">G</text>
+  <text x="45.0" y="124.5" font-family="Arial, sans-serif" font-size="1.8" fill="#aaa">V</text>
+</svg>

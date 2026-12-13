@@ -1,0 +1,25 @@
+{
+  "slug": "TrackerSeq",
+  "name": "tracker seq",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/TrackerSeq",
+  "manualUrl": "https://github.com/warrior-audio-labs/TrackerSeq",
+  "sourceUrl": "https://github.com/warrior-audio-labs/TrackerSeq",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "TrackerSeq",
+      "name": "tracker seq",
+      "description": "Rack Access-friendly tracker sequencer (Tracker Lite v1).",
+      "tags": [
+        "Sequencer"
+      ]
+    }
+  ]
+}
